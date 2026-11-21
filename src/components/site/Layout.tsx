@@ -65,7 +65,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-4">
         <div>
           <img src={logo.url} alt="NouNAZ Group of Companies" className="h-28 w-auto rounded-sm bg-background p-3" />
-          <p className="mt-6 font-serif text-2xl">Travel. Mobility. Experiences.</p>
+          <p className="mt-6 font-serif text-2xl">Travel. Mobility. Experiences.<br />By<br />NouNaz</p>
           {socials.length > 0 && (
             <div className="mt-6 flex gap-4">
               {socials.map((s) => <a key={s.label} href={s.href} aria-label={s.label} className="opacity-70 hover:opacity-100"><s.icon className="h-5 w-5" /></a>)}
