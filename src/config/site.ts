@@ -29,6 +29,10 @@ export const site = {
       name: "Nazila Noushadh",
       role: "Board of Directors",
     },
+    boardDirectorNasneen: {
+      name: "Fathimathul Nasneen",
+      role: "Board of Directors",
+    },
   },
   offices: [
     { region: "India", address: "", phone: "", email: "" },

@@ -21,3 +21,9 @@
 - [x] Verify company logos, leadership, contact links, redirects and mobile navigation; seven tests pass.
 - [x] Add the supplied WE12 International Group logo and Bahrain region.
 - [x] Add the supplied Naithern Trading logo and use the user’s latest spelling.
+
+# Fitness, board and inquiry updates
+- [x] List Ladies Fit World in Kannur and add New Fitness First for ladies and gents in Kannur.
+- [x] Add Fathimathul Nasneen to the Board of Directors with her supplied portrait.
+- [x] Add a general company inquiry form, save submissions privately and email the project owner.
+- [x] Verify fitness listings, portrait, inquiry validation, saved submission and sent owner email; remove the test submission. Eleven tests pass.

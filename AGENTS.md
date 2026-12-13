@@ -36,3 +36,4 @@ use the editor.
 - Leadership names, roles and contact details live in `src/config/site.ts` and render through `Leadership` on About and Contact; personal WhatsApp links do not change the travel inquiry destination.
 
 - Former travel routes redirect permanently to `/companies`; the active site is a company and leadership directory, so old links remain useful without exposing removed travel pages.
+- General company inquiries use `inquirySchema` on client and server, save private `contact_submissions` before `notifyOwner`, and skip notification for honeypot submissions; this preserves leads without exposing visitor details.
