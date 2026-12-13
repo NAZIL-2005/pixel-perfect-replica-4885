@@ -5,7 +5,8 @@
 - [ ] Confirm the fitness company’s exact name (waiting for user).
 - [x] Confirm Nano Technology’s exact name.
 - [x] Search the web for Nano Technology; similar names found, no verified match.
-- [ ] Identify Nano Technology’s official website/logo (waiting for user’s website).
+- [x] Add user-supplied Nano Technology and MN Interiors logos, cropped to remove screenshot edges and contact strips.
+- [ ] Identify Nano Technology’s official website (waiting for user’s website).
 
 # Leadership updates
 - [x] Add Noushad Uppdathil as Managing Director with supplied contacts.

@@ -10,19 +10,21 @@ import lebanonLogo from "@/assets/lebanon-valley-logo.jpg.asset.json";
 import qasarLogo from "@/assets/qasar-al-jinan-logo.jpg.asset.json";
 import mystLogo from "@/assets/myst-international-logo.jpg.asset.json";
 import nounazLogo from "@/assets/nounaz-logo.png.asset.json";
+import mnInteriorsLogo from "@/assets/mn-interiors-logo.png.asset.json";
+import nanoTechnologyLogo from "@/assets/nano-technology-logo.png.asset.json";
 
 export type GroupCompany = {
   key: string; name: string; sector: string; description: string; region?: string; logo?: string;
 };
 
 export const groupCompanies: GroupCompany[] = [
-  { key: "mn-interiors", name: "MN Interiors", sector: "Interiors", region: "UAE", description: "Interior specialisation in the UAE." },
+  { key: "mn-interiors", name: "MN Interiors", sector: "Interiors", region: "UAE", description: "Interior specialisation in the UAE.", logo: mnInteriorsLogo.url },
   { key: "lebanon-valley", name: "Lebanon Valley", sector: "Fresh Produce Wholesale", region: "Bahrain", description: "Wholesale fruits and vegetables in Bahrain.", logo: lebanonLogo.url },
   { key: "qasar-al-jinan", name: "Qasar Al Jinan", sector: "Fresh Produce Trade", description: "Import and export of fruits and vegetables.", logo: qasarLogo.url },
   { key: "we12", name: "WE12 International Group", sector: "Food & Beverages", description: "Import and export of food and beverages." },
   { key: "naithen", name: "Naithen Trading", sector: "General Trading", region: "Bahrain", description: "General trading in Bahrain." },
   { key: "fitness", name: "Fitness", sector: "Fitness", description: "The group’s fitness business." },
-  { key: "nano-technology", name: "Nano Technology", sector: "Security & IT", region: "UAE", description: "UAE-based camera, security solutions and IT business." },
+  { key: "nano-technology", name: "Nano Technology", sector: "Security & IT", region: "UAE", description: "UAE-based camera, security solutions and IT business.", logo: nanoTechnologyLogo.url },
   { key: "nounaz-travel", name: "NouNAZ Travel", sector: "Travel & Mobility", region: "India · UAE · Bahrain", description: "Chauffeur-driven car rentals, transfers, tours and travel planning.", logo: nounazLogo.url },
   { key: "myst", name: "MYST International", sector: "AI, Software & IT Research", region: "International", description: "Artificial intelligence, software and IT research internationally.", logo: mystLogo.url },
 ];
