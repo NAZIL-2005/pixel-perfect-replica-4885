@@ -33,3 +33,4 @@ use the editor.
 - Editable site content (services, destinations, vehicle categories) lives in `src/data/content.ts` so it can later move to a backend without touching pages.
 - All inquiry forms use `InquiryForm` + `src/lib/whatsapp.ts`; inquiries are never presented as confirmed bookings.
 - Group company content and logo references live in `src/data/content.ts`, rendered by the shared `CompanyGrid`; this keeps Home and Our Companies consistent.
+- Leadership names, roles and contact details live in `src/config/site.ts` and render through `Leadership` on About and Contact; personal WhatsApp links do not change the travel inquiry destination.

@@ -3,9 +3,10 @@ import { SectionHead, seo } from "@/components/site/Layout";
 import { InquiryForm } from "@/components/site/InquiryForm";
 import { site } from "@/config/site";
 import { serviceOptions } from "@/data/content";
+import { Leadership } from "@/components/site/Leadership";
 
 export const Route = createFileRoute("/contact")({
-  head: () => seo("Contact NouNAZ | Travel & Car Rental Inquiries", "Send an inquiry for car rentals, airport transfers, tours, flights, hotels or corporate travel in India, UAE and Bahrain."),
+  head: () => seo("Contact NouNAZ | Leadership & Travel Inquiries", "Contact NouNAZ’s Managing Director Noushad Uppdathil and Owner Muhammed Nazil K, or send a travel inquiry."),
   component: Contact,
 });
 
@@ -28,6 +29,7 @@ function Contact() {
           ]} />
         </div>
         <aside className="space-y-8 lg:col-span-4">
+          <Leadership compact />
           {site.offices.map((o) => (
             <div key={o.region} className="border-t border-border pt-6">
               <h3 className="text-3xl">{o.region}</h3>

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, SectionHead, seo } from "@/components/site/Layout";
 import { images } from "@/data/content";
+import { Leadership } from "@/components/site/Leadership";
 
 export const Route = createFileRoute("/about")({
   head: () => seo("About NouNAZ | A Group Across Trade, Technology & Travel", "Discover NouNAZ Group of Companies and its businesses in interiors, trading, fresh produce, fitness, technology and travel."),
@@ -28,6 +29,7 @@ function About() {
           <p>With a presence and business reach across India, UAE, and Bahrain, NouNAZ is built around connecting people with places, experiences, and opportunities.</p>
         </div>
       </section>
+      <Leadership />
       <section className="bg-secondary">
         <div className="mx-auto max-w-7xl px-6 py-24">
           <SectionHead eyebrow="What Guides Us" title="How we work" />
