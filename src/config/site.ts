@@ -25,6 +25,10 @@ export const site = {
       website: "https://www.mohammednazil.in/",
       bio: "AI and technology speaker, educator and AI consultant. Co-Founder at MYST International, working on intelligent workflow automation and enterprise AI agents.",
     },
+    boardDirector: {
+      name: "Nazila Noushadh",
+      role: "Board of Directors",
+    },
   },
   offices: [
     { region: "India", address: "", phone: "", email: "" },

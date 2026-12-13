@@ -3,14 +3,15 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { SectionHead } from "@/components/site/Layout";
 import noushadPortrait from "@/assets/noushad-uppdathil-portrait.png.asset.json";
 import nazilPortrait from "@/assets/muhammed-nazil-portrait.jpg.asset.json";
+import nazilaPortrait from "@/assets/nazila-noushadh-portrait.png.asset.json";
 
 export function Leadership({ compact = false }: { compact?: boolean }) {
-  const { managingDirector, owner } = site.leadership;
+  const { managingDirector, owner, boardDirector } = site.leadership;
   const directorWhatsApp = whatsappLink(managingDirector.whatsappNumber, "Hello Noushad, I would like to enquire about NouNAZ Group of Companies.");
   return (
     <section aria-label="Leadership" className={compact ? "" : "mx-auto max-w-7xl px-6 py-24"}>
       <SectionHead eyebrow="Our Leadership" title={compact ? "Contact our leadership" : "The people behind NouNAZ"} />
-      <div className={`mt-10 grid gap-8 ${compact ? "" : "md:grid-cols-2"}`}>
+      <div className={`mt-10 grid gap-8 ${compact ? "" : "md:grid-cols-2 lg:grid-cols-3"}`}>
         <article className="min-w-0 border border-border bg-card p-8">
           {!compact && <img src={noushadPortrait.url} alt={managingDirector.name} width={768} height={1024} loading="lazy" className="mb-8 aspect-[3/4] w-full object-cover object-top" />}
           <p className="eyebrow text-primary">{managingDirector.role}</p>
@@ -28,6 +29,11 @@ export function Leadership({ compact = false }: { compact?: boolean }) {
           {!compact && <p className="mt-5 text-sm leading-relaxed text-muted-foreground">{owner.bio}</p>}
           <a href={`mailto:${owner.email}`} className="mt-6 block break-all text-sm text-primary underline underline-offset-4">{owner.email}</a>
           <a href={owner.website} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm text-primary underline underline-offset-4">Nazil’s official website</a>
+        </article>
+        <article className="min-w-0 border border-border bg-card p-8">
+          {!compact && <img src={nazilaPortrait.url} alt={boardDirector.name} width={768} height={1024} loading="lazy" className="mb-8 aspect-[3/4] w-full object-cover object-top" />}
+          <p className="eyebrow text-primary">{boardDirector.role}</p>
+          <h3 className="mt-4 text-3xl">{boardDirector.name}</h3>
         </article>
       </div>
     </section>
