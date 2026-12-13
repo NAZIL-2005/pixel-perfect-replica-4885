@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as CarRentalsRouteImport } from './routes/car-rentals'
+import { Route as CompaniesRouteImport } from './routes/companies'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DestinationsRouteImport } from './routes/destinations'
 import { Route as PrivacyRouteImport } from './routes/privacy'
@@ -32,6 +33,11 @@ const AboutRoute = AboutRouteImport.update({
 const CarRentalsRoute = CarRentalsRouteImport.update({
   id: '/car-rentals',
   path: '/car-rentals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompaniesRoute = CompaniesRouteImport.update({
+  id: '/companies',
+  path: '/companies',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -69,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/car-rentals': typeof CarRentalsRoute
+  '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
   '/privacy': typeof PrivacyRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/car-rentals': typeof CarRentalsRoute
+  '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
   '/privacy': typeof PrivacyRoute
@@ -92,6 +100,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/car-rentals': typeof CarRentalsRoute
+  '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
   '/privacy': typeof PrivacyRoute
@@ -105,6 +114,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/car-rentals'
+    | '/companies'
     | '/contact'
     | '/destinations'
     | '/privacy'
@@ -116,6 +126,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/car-rentals'
+    | '/companies'
     | '/contact'
     | '/destinations'
     | '/privacy'
@@ -127,6 +138,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/car-rentals'
+    | '/companies'
     | '/contact'
     | '/destinations'
     | '/privacy'
@@ -139,6 +151,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   CarRentalsRoute: typeof CarRentalsRoute
+  CompaniesRoute: typeof CompaniesRoute
   ContactRoute: typeof ContactRoute
   DestinationsRoute: typeof DestinationsRoute
   PrivacyRoute: typeof PrivacyRoute
@@ -168,6 +181,13 @@ declare module '@tanstack/react-router' {
       path: '/car-rentals'
       fullPath: '/car-rentals'
       preLoaderRoute: typeof CarRentalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/companies': {
+      id: '/companies'
+      path: '/companies'
+      fullPath: '/companies'
+      preLoaderRoute: typeof CompaniesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -219,6 +239,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   CarRentalsRoute: CarRentalsRoute,
+  CompaniesRoute: CompaniesRoute,
   ContactRoute: ContactRoute,
   DestinationsRoute: DestinationsRoute,
   PrivacyRoute: PrivacyRoute,

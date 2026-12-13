@@ -5,10 +5,12 @@ import logo from "@/assets/nounaz-logo.png.asset.json";
 import mark from "@/assets/nounaz-mark.png.asset.json";
 import { site } from "@/config/site";
 import { whatsappLink } from "@/lib/whatsapp";
+import { Button } from "@/components/ui/button";
 
 const nav = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
+  { to: "/companies", label: "Our Companies" },
   { to: "/car-rentals", label: "Car Rentals" },
   { to: "/tours", label: "Tours" },
   { to: "/travel-services", label: "Travel Services" },
@@ -33,7 +35,7 @@ export function Header() {
             <span className="block text-[0.6rem] tracking-[0.3em] text-muted-foreground">GROUP OF COMPANIES</span>
           </span>
         </Link>
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-4 xl:gap-6 lg:flex">
           {nav.map((n) => (
             <Link key={n.to} to={n.to} activeOptions={{ exact: true }} className="text-sm text-foreground/80 transition hover:text-primary [&.active]:text-primary">
               {n.label}
@@ -41,7 +43,7 @@ export function Header() {
           ))}
           <Link to="/contact" className="bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-deep">Plan Your Journey</Link>
         </nav>
-        <button className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X /> : <Menu />}</button>
+        <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>{open ? <X /> : <Menu />}</Button>
       </div>
       {open && (
         <nav className="border-t border-border bg-background px-6 py-6 lg:hidden">

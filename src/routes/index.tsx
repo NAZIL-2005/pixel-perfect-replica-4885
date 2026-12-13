@@ -3,11 +3,13 @@ import { ArrowRight } from "lucide-react";
 import { SectionHead, seo } from "@/components/site/Layout";
 import { InquiryForm } from "@/components/site/InquiryForm";
 import { images, services, destinations } from "@/data/content";
+import { CompanyGrid } from "@/components/site/CompanyGrid";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    ...seo("NouNAZ | Chauffeur Car Rentals, Tours & Travel — India, UAE, Bahrain", "Car rental with driver, airport transfers, holiday packages and travel planning across India, UAE and Bahrain. Send an inquiry to NouNAZ."),
-    scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "TravelAgency", name: "NouNAZ Group of Companies", areaServed: ["India", "United Arab Emirates", "Bahrain"], description: "Chauffeur-driven car rentals, airport transfers, tours and travel services." }) }],
+    ...seo("NouNAZ Group of Companies | Trade, Technology, Interiors & Travel", "Explore NouNAZ’s companies in interiors, fresh produce, food and beverages, general trading, fitness, security, AI and travel."),
+    scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "NouNAZ Group of Companies", description: "A group of businesses in trade, interiors, technology, fitness and travel." }) }],
   }),
   component: Home,
 });
@@ -15,21 +17,26 @@ export const Route = createFileRoute("/")({
 function Home() {
   return (
     <>
-      <section className="relative flex min-h-[92vh] items-end overflow-hidden">
+      <section className="relative flex min-h-[72vh] items-end overflow-hidden">
         <img src={images.heroRoad} alt="Black luxury sedan on a mountain road at sunset" width={1920} height={1088} className="animate-slowzoom absolute inset-0 h-full w-full object-cover" />
         <div className="bg-overlay absolute inset-0" />
-        <div className="relative mx-auto w-full max-w-7xl px-6 pb-40 pt-32 text-primary-foreground md:pb-48">
+        <div className="relative mx-auto w-full max-w-7xl px-6 pb-16 pt-20 text-primary-foreground">
           <p className="eyebrow animate-rise">India · UAE · Bahrain</p>
-          <h1 className="animate-rise mt-6 text-6xl leading-[0.95] md:text-8xl">Every Journey.<br /><em className="font-normal">Thoughtfully Arranged.</em></h1>
-          <p className="animate-rise mt-8 max-w-xl text-lg opacity-90">From everyday transportation to extraordinary travel experiences, NouNAZ brings together mobility, travel planning, and hospitality to make every journey seamless.</p>
+          <h1 className="animate-rise mt-6 text-5xl leading-tight md:text-7xl">NouNAZ<br /><em className="font-normal">Group of Companies</em></h1>
+          <p className="animate-rise mt-8 max-w-2xl text-lg opacity-90">Interiors, trade, food, fitness, technology and travel — distinct businesses brought together by NouNAZ.</p>
           <div className="animate-rise mt-10 flex flex-wrap gap-4">
-            <a href="#services" className="bg-primary px-7 py-3.5 text-sm font-semibold transition hover:bg-primary-deep">Explore Our Services</a>
-            <a href="#inquiry" className="border border-primary-foreground/70 px-7 py-3.5 text-sm font-semibold transition hover:bg-primary-foreground hover:text-foreground">Plan Your Journey</a>
+            <Button asChild size="lg"><Link to="/companies">Our Companies <ArrowRight /></Link></Button>
+            <Button asChild size="lg" variant="outline" className="border-primary-foreground/70 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-foreground"><a href="#services">Explore Travel Services</a></Button>
           </div>
         </div>
       </section>
 
-      <section id="inquiry" className="relative z-10 mx-auto -mt-28 max-w-6xl px-6">
+      <section className="mx-auto max-w-7xl px-6 py-20">
+        <SectionHead eyebrow="Our Companies" title="One group. Many specialisations." intro="Meet the businesses that make up NouNAZ Group of Companies." />
+        <CompanyGrid />
+      </section>
+
+      <section id="inquiry" className="relative z-10 mx-auto max-w-6xl px-6">
         <div className="border border-border bg-card p-8 shadow-elegant md:p-12">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <h2 className="text-3xl md:text-4xl">Quick Travel Inquiry</h2>
@@ -70,10 +77,10 @@ function Home() {
 
       <section className="bg-primary-deep text-primary-foreground">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-24 md:grid-cols-2">
-          <h2 className="text-5xl leading-tight">More Than<br /><em>Getting You There.</em></h2>
+          <h2 className="text-5xl leading-tight">Distinct Businesses.<br /><em>One Group.</em></h2>
           <div className="space-y-5 opacity-90">
-            <p>NouNAZ Group of Companies brings transportation, travel planning, tourism, and hospitality-related services together under one roof.</p>
-            <p>From arranging a vehicle for a single journey to organising an entire travel experience, we focus on making travel simpler, more convenient, and better coordinated.</p>
+            <p>NouNAZ brings together companies across interiors, fresh produce, food and beverages, general trading, fitness, security, information technology and travel.</p>
+            <p>Travel remains part of the group, with chauffeur-driven rentals, transfers, tours and coordinated travel planning.</p>
             <Link to="/about" className="inline-flex items-center gap-2 pt-2 font-semibold text-accent">Our story <ArrowRight className="h-4 w-4" /></Link>
           </div>
         </div>
