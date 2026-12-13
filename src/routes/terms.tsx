@@ -10,7 +10,7 @@ function Page() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-24">
       <h1 className="text-5xl">Terms of Use</h1>
-      <p className="mt-6 text-muted-foreground">This page is being prepared. Information you share through our inquiry forms is used only to respond to your travel request.</p>
+      <p className="mt-6 text-muted-foreground">The full terms of use are being prepared. This website provides information about NouNAZ’s group companies and leadership. Please contact the leadership directly for business discussions.</p>
     </section>
   );
 }

@@ -1,20 +1,16 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import { Menu, X, MessageCircle, Instagram, Facebook, Linkedin } from "lucide-react";
+import { Menu, X, Instagram, Facebook, Linkedin } from "lucide-react";
 import logo from "@/assets/nounaz-logo.png.asset.json";
 import mark from "@/assets/nounaz-mark.png.asset.json";
 import { site } from "@/config/site";
-import { whatsappLink } from "@/lib/whatsapp";
 import { Button } from "@/components/ui/button";
 
 const nav = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/companies", label: "Our Companies" },
-  { to: "/car-rentals", label: "Car Rentals" },
-  { to: "/tours", label: "Tours" },
-  { to: "/travel-services", label: "Travel Services" },
-  { to: "/destinations", label: "Destinations" },
+  { to: "/leadership", label: "Leadership" },
 ] as const;
 
 export function Header() {
@@ -41,7 +37,7 @@ export function Header() {
               {n.label}
             </Link>
           ))}
-          <Link to="/contact" className="bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-deep">Plan Your Journey</Link>
+          <Link to="/contact" className="bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-deep">Contact Us</Link>
         </nav>
         <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>{open ? <X /> : <Menu />}</Button>
       </div>
@@ -64,10 +60,10 @@ export function Footer() {
   ].filter((s) => s.href);
   return (
     <footer className="bg-charcoal text-charcoal-foreground">
-      <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-4">
+      <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-3">
         <div>
           <img src={logo.url} alt="NouNAZ Group of Companies" className="h-28 w-auto rounded-sm bg-background p-3" />
-          <p className="mt-6 font-serif text-2xl">Travel. Mobility. Experiences.<br />By<br />NouNaz</p>
+          <p className="mt-6 font-serif text-2xl">Distinct businesses.<br />One group.<br />NouNAZ</p>
           {socials.length > 0 && (
             <div className="mt-6 flex gap-4">
               {socials.map((s) => <a key={s.label} href={s.href} aria-label={s.label} className="opacity-70 hover:opacity-100"><s.icon className="h-5 w-5" /></a>)}
@@ -75,11 +71,6 @@ export function Footer() {
           )}
         </div>
         <FooterCol title="Quick Links" links={[...nav, { to: "/contact", label: "Contact" }]} />
-        <FooterCol title="Services" links={[
-          { to: "/car-rentals", label: "Chauffeur Services" }, { to: "/car-rentals", label: "Airport Transfers" },
-          { to: "/tours", label: "Tour Packages" }, { to: "/travel-services", label: "Flight Booking" },
-          { to: "/travel-services", label: "Hotel Reservations" }, { to: "/contact", label: "Corporate Travel" },
-        ]} />
         <div>
           <p className="eyebrow text-accent">Operating Regions</p>
           <p className="mt-5 font-serif text-xl">India · UAE · Bahrain</p>
@@ -105,14 +96,6 @@ function FooterCol({ title, links }: { title: string; links: readonly { to: stri
       </ul>
     </div>
   );
-}
-
-export function WhatsAppFloat() {
-  const link = whatsappLink(site.whatsappNumber, "Hello NouNAZ Team, I would like to enquire about your travel services.");
-  const cls = "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-primary-foreground shadow-elegant transition hover:scale-105";
-  return link
-    ? <a href={link} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" className={cls}><MessageCircle className="h-6 w-6" /></a>
-    : <Link to="/contact" aria-label="Send an inquiry" className={cls}><MessageCircle className="h-6 w-6" /></Link>;
 }
 
 export function PageHero({ eyebrow, title, intro, image }: { eyebrow: string; title: ReactNode; intro?: string; image: string }) {

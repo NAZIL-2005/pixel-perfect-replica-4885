@@ -4,7 +4,7 @@ import { images } from "@/data/content";
 import { Leadership } from "@/components/site/Leadership";
 
 export const Route = createFileRoute("/about")({
-  head: () => seo("About NouNAZ | A Group Across Trade, Technology & Travel", "Discover NouNAZ Group of Companies and its businesses in interiors, trading, fresh produce, fitness, technology and travel."),
+  head: () => seo("About NouNAZ | Our Group & Leadership", "Discover NouNAZ Group of Companies, its business specialisations and the people behind the group."),
   component: About,
 });
 
@@ -12,7 +12,7 @@ const values = [
   ["Customer convenience", "Understanding what matters to each customer."],
   ["Clear communication", "Listening carefully and keeping conversations clear."],
   ["Personalised service", "Solutions shaped around each customer’s needs."],
-  ["Multiple specialisations", "Distinct businesses across trade, technology, interiors, fitness and travel."],
+  ["Multiple specialisations", "Distinct businesses across trade, technology, interiors and fitness."],
   ["International reach", "A presence and business reach across India, UAE and Bahrain."],
   ["Customer first", "We listen first, then work together."],
 ];
@@ -22,11 +22,11 @@ function About() {
     <>
       <PageHero eyebrow="About Us" title={<>NouNAZ <em>Group of Companies</em></>} image={images.uae} />
       <section className="mx-auto grid max-w-7xl gap-12 px-6 py-24 md:grid-cols-2">
-        <p className="font-serif text-3xl leading-snug">NouNAZ brings together businesses in interiors, trade, food, fitness, technology and travel.</p>
+        <p className="font-serif text-3xl leading-snug">NouNAZ brings together distinct businesses across interiors, trade, food, fitness and technology.</p>
         <div className="space-y-5 text-muted-foreground">
           <p>Our companies specialise in interior services, fruits and vegetables, food and beverage imports and exports, general trading, fitness, camera and security solutions, AI, software and IT research.</p>
-          <p>NouNAZ is also a travel company, arranging chauffeur-driven rentals, transfers, tours and travel services.</p>
-          <p>With a presence and business reach across India, UAE, and Bahrain, NouNAZ is built around connecting people with places, experiences, and opportunities.</p>
+          <p>Explore our company directory to learn about each business, and meet the leadership behind NouNAZ.</p>
+          <p>Our group spans India, UAE and Bahrain.</p>
         </div>
       </section>
       <Leadership />

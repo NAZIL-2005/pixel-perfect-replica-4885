@@ -34,3 +34,5 @@ use the editor.
 - All inquiry forms use `InquiryForm` + `src/lib/whatsapp.ts`; inquiries are never presented as confirmed bookings.
 - Group company content and logo references live in `src/data/content.ts`, rendered by the shared `CompanyGrid`; this keeps Home and Our Companies consistent.
 - Leadership names, roles and contact details live in `src/config/site.ts` and render through `Leadership` on About and Contact; personal WhatsApp links do not change the travel inquiry destination.
+
+- Former travel routes redirect permanently to `/companies`; the active site is a company and leadership directory, so old links remain useful without exposing removed travel pages.

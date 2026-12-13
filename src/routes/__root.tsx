@@ -12,7 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { Header, Footer, WhatsAppFloat } from "@/components/site/Layout";
+import { Header, Footer } from "@/components/site/Layout";
 
 function NotFoundComponent() {
   return (
@@ -82,11 +82,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "NouNAZ Group of Companies — Trade, Technology & Travel" },
-      { name: "description", content: "NouNAZ’s businesses span interiors, trading, fresh produce, fitness, technology and travel." },
+      { title: "NouNAZ Group of Companies — Companies & Leadership" },
+      { name: "description", content: "Discover NouNAZ’s group companies and meet its Managing Director and Owner." },
       { name: "author", content: "NouNAZ Group of Companies" },
       { property: "og:title", content: "NouNAZ Group of Companies" },
-      { property: "og:description", content: "A group of businesses across interiors, trade, food, fitness, technology and travel." },
+      { property: "og:description", content: "Discover NouNAZ’s group companies and leadership across India, UAE and Bahrain." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -132,7 +132,6 @@ function RootComponent() {
         <Outlet />
       </main>
       <Footer />
-      <WhatsAppFloat />
     </QueryClientProvider>
   );
 }

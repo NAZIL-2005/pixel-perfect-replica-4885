@@ -15,6 +15,7 @@ import { Route as CarRentalsRouteImport } from './routes/car-rentals'
 import { Route as CompaniesRouteImport } from './routes/companies'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DestinationsRouteImport } from './routes/destinations'
+import { Route as LeadershipRouteImport } from './routes/leadership'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ToursRouteImport } from './routes/tours'
@@ -50,6 +51,11 @@ const DestinationsRoute = DestinationsRouteImport.update({
   path: '/destinations',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LeadershipRoute = LeadershipRouteImport.update({
+  id: '/leadership',
+  path: '/leadership',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
+  '/leadership': typeof LeadershipRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tours': typeof ToursRoute
@@ -90,6 +97,7 @@ export interface FileRoutesByTo {
   '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
+  '/leadership': typeof LeadershipRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tours': typeof ToursRoute
@@ -103,6 +111,7 @@ export interface FileRoutesById {
   '/companies': typeof CompaniesRoute
   '/contact': typeof ContactRoute
   '/destinations': typeof DestinationsRoute
+  '/leadership': typeof LeadershipRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tours': typeof ToursRoute
@@ -117,6 +126,7 @@ export interface FileRouteTypes {
     | '/companies'
     | '/contact'
     | '/destinations'
+    | '/leadership'
     | '/privacy'
     | '/terms'
     | '/tours'
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/companies'
     | '/contact'
     | '/destinations'
+    | '/leadership'
     | '/privacy'
     | '/terms'
     | '/tours'
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/companies'
     | '/contact'
     | '/destinations'
+    | '/leadership'
     | '/privacy'
     | '/terms'
     | '/tours'
@@ -154,6 +166,7 @@ export interface RootRouteChildren {
   CompaniesRoute: typeof CompaniesRoute
   ContactRoute: typeof ContactRoute
   DestinationsRoute: typeof DestinationsRoute
+  LeadershipRoute: typeof LeadershipRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
   ToursRoute: typeof ToursRoute
@@ -204,6 +217,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DestinationsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/leadership': {
+      id: '/leadership'
+      path: '/leadership'
+      fullPath: '/leadership'
+      preLoaderRoute: typeof LeadershipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/privacy': {
       id: '/privacy'
       path: '/privacy'
@@ -242,6 +262,7 @@ const rootRouteChildren: RootRouteChildren = {
   CompaniesRoute: CompaniesRoute,
   ContactRoute: ContactRoute,
   DestinationsRoute: DestinationsRoute,
+  LeadershipRoute: LeadershipRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
   ToursRoute: ToursRoute,

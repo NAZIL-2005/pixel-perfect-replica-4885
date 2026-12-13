@@ -1,8 +1,8 @@
 # NouNAZ group expansion
 - [x] Add supplied company list and three matching logos.
-- [x] Present the group on Home, About and an Our Companies page; preserve travel services.
+- [x] Present the group on Home, About and an Our Companies page.
 - [x] Verify navigation, logo display and mobile layout; existing routing and WhatsApp tests pass.
-- [ ] Confirm the fitness company’s exact name (waiting for user).
+- [x] Confirm the fitness company as Ladies Fit World from the supplied logo.
 - [x] Confirm Nano Technology’s exact name.
 - [x] Search the web for Nano Technology; similar names found, no verified match.
 - [x] Add user-supplied Nano Technology and MN Interiors logos, cropped to remove screenshot edges and contact strips.
@@ -14,3 +14,10 @@
 - [x] Confirm identity of the newly uploaded portrait and add Noushad’s photo.
 - [x] Add Nazil’s supplied photo.
 - [x] Check leadership display, portrait loading and contact destinations on desktop and mobile.
+# Company-directory focus
+- [x] Replace travel promotions and forms with company and leadership content.
+- [x] Remove travel navigation and redirect former travel pages to Our Companies.
+- [x] Add the supplied Ladies Fit World logo from the PDF.
+- [x] Verify company logos, leadership, contact links, redirects and mobile navigation; seven tests pass.
+- [x] Add the supplied WE12 International Group logo and Bahrain region.
+- [x] Add the supplied Naithern Trading logo and use the user’s latest spelling.

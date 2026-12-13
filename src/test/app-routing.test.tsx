@@ -14,4 +14,15 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+  it.each(["/car-rentals", "/tours", "/travel-services", "/destinations"])("redirects retired %s to the company directory", async (path) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const match = router.matchRoutes(path).at(-1);
+    expect(match).toBeDefined();
+    const route = match ? router.routesById[match.routeId] : undefined;
+    expect(route?.options.beforeLoad).toBeTypeOf("function");
+    const beforeLoad = route?.options.beforeLoad;
+    if (beforeLoad) {
+      expect(() => Reflect.apply(beforeLoad, undefined, [])).toThrow(expect.objectContaining({ options: expect.objectContaining({ to: "/companies", statusCode: 301 }) }));
+    }
+  });
 });
