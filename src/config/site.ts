@@ -33,6 +33,10 @@ export const site = {
       name: "Fathimathul Nasneen",
       role: "Board of Directors",
     },
+    boardDirectorNihad: {
+      name: "Muhammed Nihad Kandathil",
+      role: "Board of Directors",
+    },
   },
   offices: [
     { region: "India", address: "", phone: "", email: "" },

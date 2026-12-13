@@ -5,9 +5,10 @@ import noushadPortrait from "@/assets/noushad-uppdathil-portrait.png.asset.json"
 import nazilPortrait from "@/assets/muhammed-nazil-portrait.jpg.asset.json";
 import nazilaPortrait from "@/assets/nazila-noushadh-portrait.png.asset.json";
 import nasneenPortrait from "@/assets/fathimathul-nasneen-portrait.png.asset.json";
+import nihadPortrait from "@/assets/muhammed-nihad-kandathil-portrait.png.asset.json";
 
 export function Leadership({ compact = false }: { compact?: boolean }) {
-  const { managingDirector, owner, boardDirector, boardDirectorNasneen } = site.leadership;
+  const { managingDirector, owner, boardDirector, boardDirectorNasneen, boardDirectorNihad } = site.leadership;
   const directorWhatsApp = whatsappLink(managingDirector.whatsappNumber, "Hello Noushad, I would like to enquire about NouNAZ Group of Companies.");
   return (
     <section aria-label="Leadership" className={compact ? "" : "mx-auto max-w-7xl px-6 py-24"}>
@@ -40,6 +41,11 @@ export function Leadership({ compact = false }: { compact?: boolean }) {
           {!compact && <img src={nasneenPortrait.url} alt={boardDirectorNasneen.name} width={768} height={1024} loading="lazy" className="mb-8 aspect-[3/4] w-full object-cover object-top" />}
           <p className="eyebrow text-primary">{boardDirectorNasneen.role}</p>
           <h3 className="mt-4 text-3xl">{boardDirectorNasneen.name}</h3>
+        </article>
+        <article className="min-w-0 border border-border bg-card p-8">
+          {!compact && <img src={nihadPortrait.url} alt={boardDirectorNihad.name} width={768} height={1024} loading="lazy" className="mb-8 aspect-[3/4] w-full object-cover object-top" />}
+          <p className="eyebrow text-primary">{boardDirectorNihad.role}</p>
+          <h3 className="mt-4 text-3xl">{boardDirectorNihad.name}</h3>
         </article>
       </div>
     </section>
