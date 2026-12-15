@@ -32,4 +32,12 @@
 - [x] Change Nazil’s title to CEO and correct Nazila Noushad and Muhammed Nihad throughout the site.
 - [x] Add supplied company phone numbers to Home and Our Companies.
 - [x] Verify updated leadership, phone links and mobile display.
-- [ ] Confirm Qasar’s country code (waiting for user; show supplied local number meanwhile).
+- [x] Confirm Qasar Al Jinan’s number as a Bahrain number, +973 33210978.
+
+# WhatsApp-first contact
+- [x] Add a floating WhatsApp icon plus WhatsApp links in the header, footer, home, companies and leadership.
+- [x] Make every company contact open WhatsApp with a pre-filled message.
+- [x] Remove the Contact page inquiry form so inquiries go straight to WhatsApp.
+- [x] Add Nazil’s WhatsApp number to his leadership profile.
+- [ ] Confirm the exact digits of Nazil’s India WhatsApp number (waiting for user).
+- [ ] WhatsApp numbers for Nazila, Nasneen and Nihad (waiting for user).

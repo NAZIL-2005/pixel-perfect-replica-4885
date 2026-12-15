@@ -5,6 +5,13 @@ import logo from "@/assets/nounaz-logo.png.asset.json";
 import mark from "@/assets/nounaz-mark.png.asset.json";
 import { site } from "@/config/site";
 import { Button } from "@/components/ui/button";
+import { whatsappLink } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
+
+const groupWhatsApp = whatsappLink(
+  site.whatsappNumber,
+  "Hello NouNAZ Team, I would like to enquire about NouNAZ Group of Companies.",
+);
 
 const nav = [
   { to: "/", label: "Home" },
@@ -37,6 +44,11 @@ export function Header() {
               {n.label}
             </Link>
           ))}
+          {groupWhatsApp && (
+            <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 border border-primary/40 px-4 py-2.5 text-sm font-semibold text-primary transition hover:bg-primary hover:text-primary-foreground">
+              <WhatsAppIcon className="h-4 w-4" /> WhatsApp
+            </a>
+          )}
           <Link to="/contact" className="bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary-deep">Contact Us</Link>
         </nav>
         <Button variant="ghost" size="icon" className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>{open ? <X /> : <Menu />}</Button>
@@ -46,6 +58,11 @@ export function Header() {
           {[...nav, { to: "/contact", label: "Contact" } as const].map((n) => (
             <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="block border-b border-border py-3 font-serif text-xl">{n.label}</Link>
           ))}
+          {groupWhatsApp && (
+            <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer" className="mt-5 flex items-center gap-3 bg-whatsapp px-5 py-3 font-semibold text-background">
+              <WhatsAppIcon className="h-5 w-5" /> Chat on WhatsApp
+            </a>
+          )}
         </nav>
       )}
     </header>
@@ -74,6 +91,11 @@ export function Footer() {
         <div>
           <p className="eyebrow text-accent">Operating Regions</p>
           <p className="mt-5 font-serif text-xl">India · UAE · Bahrain</p>
+          {groupWhatsApp && (
+            <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-sm opacity-80 transition hover:opacity-100">
+              <WhatsAppIcon className="h-4 w-4" /> Chat with NouNAZ on WhatsApp
+            </a>
+          )}
           {site.email && <a href={`mailto:${site.email}`} className="mt-4 block text-sm opacity-80">{site.email}</a>}
         </div>
       </div>

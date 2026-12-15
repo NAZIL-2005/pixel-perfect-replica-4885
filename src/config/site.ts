@@ -23,6 +23,8 @@ export const site = {
       role: "CEO",
       email: "muhammednazilmyst@gmail.com",
       website: "https://www.mohammednazil.in/",
+      whatsappNumber: "9197472781717",
+      whatsappDisplay: "+91 97472781717",
       bio: "AI and technology speaker, educator and AI consultant. Co-Founder at MYST International, working on intelligent workflow automation and enterprise AI agents.",
     },
     boardDirector: {
@@ -39,7 +41,7 @@ export const site = {
     },
   },
   companyPhones: {
-    "qasar-al-jinan": ["33210978"],
+    "qasar-al-jinan": ["+973 33210978"],
     we12: ["+973 33186555"],
     naithen: ["+973 33950796"],
     fitness: ["+91 9567355473"],

@@ -4,6 +4,14 @@ import { SectionHead, seo } from "@/components/site/Layout";
 import { CompanyGrid } from "@/components/site/CompanyGrid";
 import { Leadership } from "@/components/site/Leadership";
 import { Button } from "@/components/ui/button";
+import { site } from "@/config/site";
+import { whatsappLink } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
+
+const groupWhatsApp = whatsappLink(
+  site.whatsappNumber,
+  "Hello NouNAZ Team, I would like to enquire about NouNAZ Group of Companies.",
+);
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,6 +33,13 @@ function Home() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Button asChild size="lg"><Link to="/companies">Our Companies <ArrowRight /></Link></Button>
               <Button asChild size="lg" variant="outline"><Link to="/leadership">Meet Our Leadership</Link></Button>
+              {groupWhatsApp && (
+                <Button asChild size="lg" className="bg-whatsapp text-background hover:bg-whatsapp/90">
+                  <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer">
+                    <WhatsAppIcon className="h-5 w-5" /> Chat on WhatsApp
+                  </a>
+                </Button>
+              )}
             </div>
           </div>
           <div className="border-l border-primary/30 pl-8">
@@ -41,7 +56,16 @@ function Home() {
       <section className="bg-primary-deep text-primary-foreground">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-8 px-6 py-20">
           <div><p className="eyebrow">Connect with NouNAZ</p><h2 className="mt-4 text-4xl">Start a conversation with our leadership.</h2></div>
-          <Button asChild size="lg" variant="outline"><Link to="/contact">Contact Us <ArrowRight /></Link></Button>
+          <div className="flex flex-wrap gap-4">
+            {groupWhatsApp && (
+              <Button asChild size="lg" className="bg-whatsapp text-background hover:bg-whatsapp/90">
+                <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer">
+                  <WhatsAppIcon className="h-5 w-5" /> Chat on WhatsApp
+                </a>
+              </Button>
+            )}
+            <Button asChild size="lg" variant="outline"><Link to="/contact">Contact Us <ArrowRight /></Link></Button>
+          </div>
         </div>
       </section>
     </>
