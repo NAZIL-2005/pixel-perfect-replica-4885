@@ -20,13 +20,13 @@ export const site = {
     },
     owner: {
       name: "Muhammed Nazil K",
-      role: "Owner",
+      role: "CEO",
       email: "muhammednazilmyst@gmail.com",
       website: "https://www.mohammednazil.in/",
       bio: "AI and technology speaker, educator and AI consultant. Co-Founder at MYST International, working on intelligent workflow automation and enterprise AI agents.",
     },
     boardDirector: {
-      name: "Nazila Noushadh",
+      name: "Nazila Noushad",
       role: "Board of Directors",
     },
     boardDirectorNasneen: {
@@ -34,10 +34,20 @@ export const site = {
       role: "Board of Directors",
     },
     boardDirectorNihad: {
-      name: "Muhammed Nihad Kandathil",
+      name: "Muhammed Nihad",
       role: "Board of Directors",
     },
   },
+  companyPhones: {
+    "qasar-al-jinan": ["33210978"],
+    we12: ["+973 33186555"],
+    naithen: ["+973 33950796"],
+    fitness: ["+91 9567355473"],
+    "new-fitness-first": ["+91 9567355473"],
+    "nano-technology": ["+971 551484706", "+971 554433035"],
+    "nounaz-travel": ["+91 8086445660"],
+    "mn-interiors": ["+971 55 595 9662"],
+  } as Record<string, string[]>,
   offices: [
     { region: "India", address: "", phone: "", email: "" },
     { region: "UAE", address: "", phone: "", email: "" },

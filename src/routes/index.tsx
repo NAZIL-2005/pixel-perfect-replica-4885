@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    ...seo("NouNAZ Group of Companies | Companies & Leadership", "Explore the NouNAZ group company directory and meet Managing Director Noushad Uppdathil and Owner Muhammed Nazil K."),
+    ...seo("NouNAZ Group of Companies | Companies & Leadership", "Explore the NouNAZ group company directory and meet Managing Director Noushad Uppdathil and CEO Muhammed Nazil K."),
     scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "NouNAZ Group of Companies", description: "A group of businesses across interiors, trade, food, fitness and technology." }) }],
   }),
   component: Home,

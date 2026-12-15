@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "NouNAZ Group of Companies — Companies & Leadership" },
-      { name: "description", content: "Discover NouNAZ’s group companies and meet its Managing Director and Owner." },
+      { name: "description", content: "Discover NouNAZ’s group companies and meet its Managing Director and CEO." },
       { name: "author", content: "NouNAZ Group of Companies" },
       { property: "og:title", content: "NouNAZ Group of Companies" },
       { property: "og:description", content: "Discover NouNAZ’s group companies and leadership across India, UAE and Bahrain." },

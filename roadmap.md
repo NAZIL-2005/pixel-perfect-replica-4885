@@ -10,7 +10,7 @@
 
 # Leadership updates
 - [x] Add Noushad Uppdathil as Managing Director with supplied contacts.
-- [x] Add Nazil as Owner and professional details from his official website.
+- [x] Add Nazil as CEO and professional details from his official website.
 - [x] Confirm identity of the newly uploaded portrait and add Noushad’s photo.
 - [x] Add Nazil’s supplied photo.
 - [x] Check leadership display, portrait loading and contact destinations on desktop and mobile.
@@ -27,3 +27,9 @@
 - [x] Add Fathimathul Nasneen to the Board of Directors with her supplied portrait.
 - [x] Add a general company inquiry form, save submissions privately and email the project owner.
 - [x] Verify fitness listings, portrait, inquiry validation, saved submission and sent owner email; remove the test submission. Eleven tests pass.
+
+# Current leadership and company contacts
+- [x] Change Nazil’s title to CEO and correct Nazila Noushad and Muhammed Nihad throughout the site.
+- [x] Add supplied company phone numbers to Home and Our Companies.
+- [x] Verify updated leadership, phone links and mobile display.
+- [ ] Confirm Qasar’s country code (waiting for user; show supplied local number meanwhile).
