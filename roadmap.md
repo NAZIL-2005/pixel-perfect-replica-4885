@@ -39,5 +39,5 @@
 - [x] Make every company contact open WhatsApp with a pre-filled message.
 - [x] Remove the Contact page inquiry form so inquiries go straight to WhatsApp.
 - [x] Add Nazil’s WhatsApp number to his leadership profile.
-- [ ] Confirm the exact digits of Nazil’s India WhatsApp number (waiting for user).
+- [x] Correct Nazil’s India WhatsApp number to +91 9747281717.
 - [ ] WhatsApp numbers for Nazila, Nasneen and Nihad (waiting for user).

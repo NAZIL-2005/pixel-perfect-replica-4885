@@ -23,8 +23,8 @@ export const site = {
       role: "CEO",
       email: "muhammednazilmyst@gmail.com",
       website: "https://www.mohammednazil.in/",
-      whatsappNumber: "9197472781717",
-      whatsappDisplay: "+91 97472781717",
+      whatsappNumber: "919747281717",
+      whatsappDisplay: "+91 9747281717",
       bio: "AI and technology speaker, educator and AI consultant. Co-Founder at MYST International, working on intelligent workflow automation and enterprise AI agents.",
     },
     boardDirector: {
