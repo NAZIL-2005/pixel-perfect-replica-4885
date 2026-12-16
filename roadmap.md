@@ -40,6 +40,7 @@
 - [x] Remove the Contact page inquiry form so inquiries go straight to WhatsApp.
 - [x] Add Nazil’s WhatsApp number to his leadership profile.
 - [x] Correct Nazil’s India WhatsApp number to +91 9747281717.
+- [x] Show WhatsApp buttons for Noushad and Nazil only at the bottom of the Home page.
 - [ ] WhatsApp numbers for Nazila, Nasneen and Nihad (waiting for user).
 
 # Ladies Fit World gallery

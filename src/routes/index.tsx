@@ -13,6 +13,16 @@ const groupWhatsApp = whatsappLink(
   "Hello NouNAZ Team, I would like to enquire about NouNAZ Group of Companies.",
 );
 
+const noushadWhatsApp = whatsappLink(
+  site.leadership.managingDirector.whatsappNumber,
+  "Hello Noushad, I would like to enquire about NouNAZ Group of Companies.",
+);
+
+const nazilWhatsApp = whatsappLink(
+  site.leadership.owner.whatsappNumber,
+  "Hello Nazil, I would like to enquire about NouNAZ Group of Companies.",
+);
+
 export const Route = createFileRoute("/")({
   head: () => ({
     ...seo("NouNAZ Group of Companies | Companies & Leadership", "Explore the NouNAZ group company directory and meet Managing Director Noushad Uppdathil and CEO Muhammed Nazil K."),
@@ -57,14 +67,21 @@ function Home() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-8 px-6 py-20">
           <div><p className="eyebrow">Connect with NouNAZ</p><h2 className="mt-4 text-4xl">Start a conversation with our leadership.</h2></div>
           <div className="flex flex-wrap gap-4">
-            {groupWhatsApp && (
+            {noushadWhatsApp && (
               <Button asChild size="lg" className="bg-whatsapp text-background hover:bg-whatsapp/90">
-                <a href={groupWhatsApp} target="_blank" rel="noopener noreferrer">
-                  <WhatsAppIcon className="h-5 w-5" /> Chat on WhatsApp
+                <a href={noushadWhatsApp} target="_blank" rel="noopener noreferrer">
+                  <WhatsAppIcon className="h-5 w-5" /> WhatsApp: {site.leadership.managingDirector.name}
                 </a>
               </Button>
             )}
-            <Button asChild size="lg" variant="outline"><Link to="/contact">Contact Us <ArrowRight /></Link></Button>
+            {nazilWhatsApp && (
+              <Button asChild size="lg" className="bg-whatsapp text-background hover:bg-whatsapp/90">
+                <a href={nazilWhatsApp} target="_blank" rel="noopener noreferrer">
+                  <WhatsAppIcon className="h-5 w-5" /> WhatsApp: {site.leadership.owner.name}
+                </a>
+              </Button>
+            )}
+            <Button asChild size="lg" variant="outline" className="border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground"><Link to="/contact">Contact Us <ArrowRight /></Link></Button>
           </div>
         </div>
       </section>
