@@ -41,3 +41,7 @@
 - [x] Add Nazil’s WhatsApp number to his leadership profile.
 - [x] Correct Nazil’s India WhatsApp number to +91 9747281717.
 - [ ] WhatsApp numbers for Nazila, Nasneen and Nihad (waiting for user).
+
+# Ladies Fit World gallery
+- [x] Add the seven supplied gym photos and the supplied Google photo link.
+- [x] Verify gallery opening, photo selection, closing and mobile layout on Home and Our Companies.

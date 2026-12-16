@@ -2,19 +2,20 @@ import { groupCompanies } from "@/data/content";
 import { site } from "@/config/site";
 import { whatsappLink } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
+import { CompanyGallery } from "@/components/site/CompanyGallery";
 
 export function CompanyGrid() {
   return (
     <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {groupCompanies.map((company, index) => (
         <article key={company.key} className="flex min-w-0 flex-col border border-border bg-card">
-          <div className="flex h-48 items-center justify-center border-b border-border p-6">
+          {company.photos?.length ? <CompanyGallery company={company} /> : <div className="flex h-48 items-center justify-center border-b border-border p-6">
             {company.logo ? (
               <img src={company.logo} alt={`${company.name} logo`} loading="lazy" className="h-full w-full object-contain" />
             ) : (
               <p className="max-w-full break-words text-center font-serif text-3xl leading-tight text-primary">{company.name}</p>
             )}
-          </div>
+          </div>}
           <div className="flex flex-1 flex-col p-7">
             <p className="text-xs font-semibold uppercase text-primary">{company.sector}</p>
             <h3 className="mt-3 break-words text-3xl leading-tight">{company.name}</h3>
