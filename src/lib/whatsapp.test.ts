@@ -23,4 +23,12 @@ describe("whatsapp inquiry", () => {
       }
     }
   });
+  it("keeps +91 8086445660 on NouNAZ Travel only and points the group number to Noushad", () => {
+    expect(site.whatsappNumber).toBe("97333210978");
+    expect(site.companyPhones["nounaz-travel"] ?? []).toContain("+91 8086445660");
+    for (const [key, phones] of Object.entries(site.companyPhones)) {
+      if (key === "nounaz-travel") continue;
+      expect(phones.some((phone) => phone.replace(/\D/g, "") === "918086445660")).toBe(false);
+    }
+  });
 });

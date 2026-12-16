@@ -7,7 +7,7 @@ export const site = {
   name: "NouNAZ Group of Companies",
   tagline: "Distinct businesses. One group.",
   /** International format, digits only, e.g. "971501234567". Empty = WhatsApp disabled. */
-  whatsappNumber: "918086445660",
+  whatsappNumber: "97333210978",
   email: "",
   leadership: {
     managingDirector: {

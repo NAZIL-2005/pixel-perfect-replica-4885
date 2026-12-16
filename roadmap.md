@@ -46,3 +46,8 @@
 # Ladies Fit World gallery
 - [x] Add the seven supplied gym photos and the supplied Google photo link.
 - [x] Verify gallery opening, photo selection, closing and mobile layout on Home and Our Companies.
+
+# Number reassignment
+- [x] Remove +91 8086445660 from the group WhatsApp number and point every group link to Noushad's +973 33210978.
+- [x] Keep +91 8086445660 on NouNAZ Travel only; MN Interiors keeps its +971 55 595 9662 number.
+- [x] Verify the +91 number appears only on NouNAZ Travel and every other WhatsApp link opens Noushad's chat.
